@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BigPlanetarium - The Planets</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Skip link for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Site header with logo and navigation -->
+    <header class="main-nav">
+      <div class="container nav-flex">
+        <div class="logo">BigPlanetarium</div>
+        <!-- Main navigation using hyperlinks between pages -->
+        <nav aria-label="Main navigation">
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="planets.html" class="active">The Planets</a></li>
+            <li><a href="earth.html">Earth</a></li>
+            <li><a href="mars.html">Mars</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main page content -->
+    <main id="main-content">
+      <div class="container">
+        <h1>The Planets of Our Solar System</h1>
+        <p>
+          Our solar system has eight planets, each unique in size, composition,
+          and character. Click "Show Facts" on any planet to reveal more
+          details!
+        </p>
+
+        <!-- Planet card grid — each card is an article for semantic correctness -->
+        <section aria-label="Planet cards">
+          <div class="planet-grid">
+            <!-- Mercury -->
+            <article class="planet-card">
+              <img
+                src="EW0108829708G4release_mercury-jpg.jpg"
+                alt="Mercury, a grey cratered planet"
+                class="planet-img"
+              />
+              <h2>☿ Mercury</h2>
+              <p>
+                The smallest planet and closest to the Sun. It has no atmosphere
+                and extreme temperature swings.
+              </p>
+              <button
+                class="calc-btn"
+                onclick="toggleFacts('mercury-facts', this)"
+              >
+                Show Facts
+              </button>
+              <ul class="facts-list" id="mercury-facts" hidden>
+                <li>Diameter: 4,879 km</li>
+                <li>Distance from Sun: 57.9 million km</li>
+                <li>Day length: 59 Earth days</li>
+                <li>Moons: 0</li>
+              </ul>
+            </article>
+
+            <!-- Venus -->
+            <article class="planet-card">
+              <img
+                src="venus-mariner-10-pia23791-fig2.jpg"
+                alt="Venus, a pale yellow planet covered in thick clouds"
+                class="planet-img"
+              />
+              <h2>♀ Venus</h2>
+              <p>
+                The hottest planet due to its thick atmosphere of carbon
+                dioxide. Often called Earth's twin in size.
+              </p>
+              <button
+                class="calc-btn"
+                onclick="toggleFacts('venus-facts', this)"
+              >
+                Show Facts
+              </button>
+              <ul class="facts-list" id="venus-facts" hidden>
+                <li>Diameter: 12,104 km</li>
+                <li>Distance from Sun: 108.2 million km</li>
+                <li>Day length: 243 Earth days</li>
+                <li>Moons: 0</li>
+              </ul>
+            </article>
+
+            <!-- Earth -->
+            <article class="planet-card">
+              <img
+                src="safires-epc-20240903.jpg"
+                alt="Earth, a blue and green planet with white clouds"
+                class="planet-img"
+              />
+              <h2>🌍 Earth</h2>
+              <p>
+                Our home planet and the only known world to support life.
+                Covered mostly in liquid water.
+              </p>
+              <button
+                class="calc-btn"
+                onclick="toggleFacts('earth-facts', this)"
+              >
+                Show Facts
+              </button>
+              <ul class="facts-list" id="earth-facts" hidden>
+                <li>Diameter: 12,742 km</li>
+                <li>Distance from Sun: 149.6 million km</li>
+                <li>Day length: 24 hours</li>
+                <li>Moons: 1</li>
+              </ul>
+            </article>
+
+            <!-- Mars -->
+            <article class="planet-card">
+              <img
+                src="177d9e00-cc4a-11f0-a892-01d657345866.jpg"
+                alt="Mars, a reddish rocky planet"
+                class="planet-img"
+              />
+              <h2>♂ Mars</h2>
+              <p>
+                The Red Planet, home to the tallest volcano in the solar system
+                — Olympus Mons.
+              </p>
+              <button
+                class="calc-btn"
+                onclick="toggleFacts('mars-facts', this)"
+              >
+                Show Facts
+              </button>
+              <ul class="facts-list" id="mars-facts" hidden>
+                <li>Diameter: 6,779 km</li>
+                <li>Distance from Sun: 227.9 million km</li>
+                <li>Day length: 24 hrs 37 mins</li>
+                <li>Moons: 2</li>
+              </ul>
+            </article>
+
+            <!-- Jupiter -->
+            <article class="planet-card">
+              <img
+                src="jupiter-marble-pia22946-1920x640-1.jpg"
+                alt="Jupiter, a large striped gas giant with a great red spot"
+                class="planet-img"
+              />
+              <h2>♃ Jupiter</h2>
+              <p>
+                The largest planet in our solar system. Its Great Red Spot is a
+                storm that has raged for centuries.
+              </p>
+              <button
+                class="calc-btn"
+                onclick="toggleFacts('jupiter-facts', this)"
+              >
+                Show Facts
+              </button>
+              <ul class="facts-list" id="jupiter-facts" hidden>
+                <li>Diameter: 139,820 km</li>
+                <li>Distance from Sun: 778.5 million km</li>
+                <li>Day length: 10 hours</li>
+                <li>Moons: 95</li>
+              </ul>
+            </article>
+
+            <!-- Saturn -->
+            <article class="planet-card">
+              <img
+                src="saturn-farewell-pia21345.jpg"
+                alt="Saturn, a gas giant with prominent rings"
+                class="planet-img"
+              />
+              <h2>♄ Saturn</h2>
+              <p>
+                Famous for its stunning ring system made of ice and rock. Saturn
+                is less dense than water.
+              </p>
+              <button
+                class="calc-btn"
+                onclick="toggleFacts('saturn-facts', this)"
+              >
+                Show Facts
+              </button>
+              <ul class="facts-list" id="saturn-facts" hidden>
+                <li>Diameter: 116,460 km</li>
+                <li>Distance from Sun: 1.43 billion km</li>
+                <li>Day length: 10.7 hours</li>
+                <li>Moons: 146</li>
+              </ul>
+            </article>
+
+            <!-- Uranus -->
+            <article class="planet-card">
+              <img
+                src="PIA18182~orig.jpg"
+                alt="Uranus, a blue-green ice giant"
+                class="planet-img"
+              />
+              <h2>⛢ Uranus</h2>
+              <p>
+                An ice giant that rotates on its side. Its blue-green colour
+                comes from methane in its atmosphere.
+              </p>
+              <button
+                class="calc-btn"
+                onclick="toggleFacts('uranus-facts', this)"
+              >
+                Show Facts
+              </button>
+              <ul class="facts-list" id="uranus-facts" hidden>
+                <li>Diameter: 50,724 km</li>
+                <li>Distance from Sun: 2.87 billion km</li>
+                <li>Day length: 17 hours</li>
+                <li>Moons: 28</li>
+              </ul>
+            </article>
+
+            <!-- Neptune -->
+            <article class="planet-card">
+              <img
+                src="PIA01492-1.jpg"
+                alt="Neptune, a deep blue ice giant"
+                class="planet-img"
+              />
+              <h2>♆ Neptune</h2>
+              <p>
+                The windiest planet, with storms reaching 2,100 km/h. The
+                farthest planet from the Sun.
+              </p>
+              <button
+                class="calc-btn"
+                onclick="toggleFacts('neptune-facts', this)"
+              >
+                Show Facts
+              </button>
+              <ul class="facts-list" id="neptune-facts" hidden>
+                <li>Diameter: 49,244 km</li>
+                <li>Distance from Sun: 4.5 billion km</li>
+                <li>Day length: 16 hours</li>
+                <li>Moons: 16</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <!-- Comparison table of all planets -->
+        <section aria-label="Planet comparison table">
+          <h2>Planet Comparison</h2>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Planet</th>
+                  <th scope="col">Diameter (km)</th>
+                  <th scope="col">Moons</th>
+                  <th scope="col">Day Length</th>
+                  <th scope="col">Gravity (x Earth)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Mercury</td>
+                  <td>4,879</td>
+                  <td>0</td>
+                  <td>59 days</td>
+                  <td>0.38</td>
+                </tr>
+                <tr>
+                  <td>Venus</td>
+                  <td>12,104</td>
+                  <td>0</td>
+                  <td>243 days</td>
+                  <td>0.91</td>
+                </tr>
+                <tr>
+                  <td>Earth</td>
+                  <td>12,742</td>
+                  <td>1</td>
+                  <td>24 hours</td>
+                  <td>1.00</td>
+                </tr>
+                <tr>
+                  <td>Mars</td>
+                  <td>6,779</td>
+                  <td>2</td>
+                  <td>24h 37m</td>
+                  <td>0.38</td>
+                </tr>
+                <tr>
+                  <td>Jupiter</td>
+                  <td>139,820</td>
+                  <td>95</td>
+                  <td>10 hours</td>
+                  <td>2.34</td>
+                </tr>
+                <tr>
+                  <td>Saturn</td>
+                  <td>116,460</td>
+                  <td>146</td>
+                  <td>10.7 hours</td>
+                  <td>1.06</td>
+                </tr>
+                <tr>
+                  <td>Uranus</td>
+                  <td>50,724</td>
+                  <td>28</td>
+                  <td>17 hours</td>
+                  <td>0.92</td>
+                </tr>
+                <tr>
+                  <td>Neptune</td>
+                  <td>49,244</td>
+                  <td>16</td>
+                  <td>16 hours</td>
+                  <td>1.19</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Site footer -->
+    <footer>
+      <div class="container">
+        <p>&copy; 2026 BigPlanetarium. All rights reserved.</p>
+        <!-- Source credit for planet facts -->
+        <p class="footer-source">
+          Planet facts sourced from
+          <a href="https://solarsystem.nasa.gov" target="_blank" rel="noopener"
+            >NASA Solar System Exploration
+          </a>.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

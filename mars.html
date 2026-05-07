@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BigPlanetarium - Mars</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Skip link for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Site header with logo and navigation -->
+    <header class="main-nav">
+      <div class="container nav-flex">
+        <div class="logo">BigPlanetarium</div>
+        <!-- Main navigation using hyperlinks between pages -->
+        <nav aria-label="Main navigation">
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="planets.html">The Planets</a></li>
+            <li><a href="earth.html">Earth</a></li>
+            <li><a href="mars.html" class="active">Mars</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main page content -->
+    <main id="main-content">
+      <div class="container">
+        <h1>Mars - The Red Planet</h1>
+
+        <!-- Planet layout: text on left, image on right -->
+        <div class="planet-layout">
+          <!-- Article for the main written content about Mars -->
+          <article class="text-box">
+            <h2>About Mars</h2>
+            <p>
+              Mars is the fourth planet from the Sun, known for its reddish
+              appearance due to iron oxide on its surface. It's a cold, desert
+              world with the largest volcano and canyon in the solar system.
+            </p>
+
+            <!-- Key facts displayed as flex pill cards -->
+            <p>Key facts:</p>
+            <ul class="facts-list">
+              <li>Diameter: 6,779 km</li>
+              <li>Distance from Sun: 227.9 million km</li>
+              <li>Day length: 24 hours 37 minutes</li>
+              <li>Year length: 687 Earth days</li>
+            </ul>
+
+            <!-- Interactive weight calculator (JavaScript interaction) -->
+            <div class="calc-card">
+              <h3>Weight Calculator</h3>
+              <p>Enter your weight on Earth to see what you'd weigh on Mars!</p>
+              <!-- Flexbox row: label, input, and button aligned horizontally -->
+              <div class="calc-row">
+                <label for="mars-input">Your weight (kg):</label>
+                <input type="number" id="mars-input" min="1" max="500" />
+                <button class="calc-btn" onclick="calcWeight('mars')">
+                  Calculate
+                </button>
+              </div>
+              <!-- Result is injected here by script.js -->
+              <div id="mars-result"></div>
+            </div>
+          </article>
+
+          <!-- Figure with caption for the Mars image -->
+          <figure>
+            <img
+              src="177d9e00-cc4a-11f0-a892-01d657345866.jpg"
+              alt="A reddish image of Mars showing its surface features"
+              class="hero-img"
+            />
+            <figcaption>Mars, the Red Planet</figcaption>
+          </figure>
+        </div>
+      </div>
+    </main>
+
+    <!-- Site footer -->
+    <footer>
+      <div class="container">
+        <p>&copy; 2026 BigPlanetarium. All rights reserved.</p>
+        <!-- Source credit for planet facts -->
+        <p class="footer-source">
+          Planet facts sourced from
+          <a href="https://solarsystem.nasa.gov" target="_blank" rel="noopener"
+            >NASA Solar System Exploration
+          </a>.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BigPlanetarium - Home</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Skip link for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Site header with logo and navigation -->
+    <header class="main-nav">
+      <div class="container nav-flex">
+        <div class="logo">BigPlanetarium</div>
+        <!-- Main navigation using hyperlinks between pages -->
+        <nav aria-label="Main navigation">
+          <ul>
+            <li><a href="home.html" class="active">Home</a></li>
+            <li><a href="planets.html">The Planets</a></li>
+            <li><a href="earth.html">Earth</a></li>
+            <li><a href="mars.html">Mars</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main page content -->
+    <main id="main-content">
+      <div class="container">
+        <h1>Welcome to BigPlanetarium</h1>
+        <p>
+          Discover the wonders of the Milky Way galaxy and its planets. We're a
+          Bristol-based planetarium dedicated to making space education fun and
+          accessible for everyone!
+        </p>
+
+        <!-- Hero layout: text on left, image on right -->
+        <div class="hero-layout">
+          <!-- Article for the main written content -->
+          <article class="text-box">
+            <h2>The Milky Way Galaxy</h2>
+            <p>
+              The Milky Way is a spiral galaxy containing 100-400 billion stars,
+              including our Sun. It's about 100,000 light-years across and home
+              to countless planets, nebulae, and mysteries waiting to be
+              explored.
+            </p>
+            <p>
+              Our solar system is just one small part of this vast galaxy. Learn
+              about the planets that orbit our Sun and imagine the possibilities
+              beyond!
+            </p>
+
+            <!-- Embedded YouTube video (rich media) -->
+            <iframe
+              width="560"
+              height="315"
+              src="https://www.youtube.com/embed/0fKBhvDjuy0"
+              title="Journey through the Milky Way"
+              frameborder="0"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+              "
+              allowfullscreen
+            ></iframe>
+          </article>
+
+          <!-- Figure with caption for the galaxy image -->
+          <figure>
+            <img
+              src="black-galaxy-milky-way-ejoaxntxyml9zkoq.jpg"
+              alt="A stunning image of the Milky Way galaxy showing stars and cosmic dust"
+              class="hero-img"
+            />
+            <figcaption>The Milky Way galaxy as seen from Earth</figcaption>
+          </figure>
+        </div>
+      </div>
+    </main>
+
+    <!-- Site footer -->
+    <footer>
+      <div class="container">
+        <p>&copy; 2026 BigPlanetarium. All rights reserved.</p>
+        <!-- Source credit for planet facts -->
+        <p class="footer-source">
+          Planet facts sourced from
+          <a href="https://solarsystem.nasa.gov" target="_blank" rel="noopener"
+            >NASA Solar System Exploration
+          </a>.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

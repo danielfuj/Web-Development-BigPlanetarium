@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BigPlanetarium - Earth</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Skip link for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Site header with logo and navigation -->
+    <header class="main-nav">
+      <div class="container nav-flex">
+        <div class="logo">BigPlanetarium</div>
+        <!-- Main navigation using hyperlinks between pages -->
+        <nav aria-label="Main navigation">
+          <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="planets.html">The Planets</a></li>
+            <li><a href="earth.html" class="active">Earth</a></li>
+            <li><a href="mars.html">Mars</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main page content -->
+    <main id="main-content">
+      <div class="container">
+        <h1>Earth - Our Home Planet</h1>
+
+        <!-- Planet layout: text on left, image on right -->
+        <div class="planet-layout">
+          <!-- Article for the main written content about Earth -->
+          <article class="text-box">
+            <h2>About Earth</h2>
+            <p>
+              Earth is the third planet from the Sun and the only known planet
+              in the universe to harbor life. It's a rocky planet with a diverse
+              atmosphere, oceans covering 71% of its surface, and a rich
+              biosphere.
+            </p>
+
+            <!-- Key facts displayed as flex pill cards -->
+            <p>Key facts:</p>
+            <ul class="facts-list">
+              <li>Diameter: 12,742 km</li>
+              <li>Distance from Sun: 149.6 million km</li>
+              <li>Day length: 24 hours</li>
+              <li>Year length: 365.25 days</li>
+            </ul>
+
+            <!-- Interactive weight calculator (JavaScript interaction) -->
+            <div class="calc-card">
+              <h3>Weight Calculator</h3>
+              <p>
+                Enter your weight on Earth to see what you'd weigh on other
+                planets!
+              </p>
+              <!-- Flexbox row: label, input, and button aligned horizontally -->
+              <div class="calc-row">
+                <label for="earth-input">Your weight (kg):</label>
+                <input type="number" id="earth-input" min="1" max="500" />
+                <button class="calc-btn" onclick="calcWeight('earth')">
+                  Calculate
+                </button>
+              </div>
+              <!-- Result is injected here by script.js -->
+              <div id="earth-result"></div>
+            </div>
+          </article>
+
+          <!-- Figure with caption for the Earth image -->
+          <figure>
+            <img
+              src="beautiful-view-earth-space-sun-shining-brightly-background-planet-appears-to-be-covered-variety-colors-364462779.webp"
+              alt="A beautiful blue and green image of Earth from space, showing continents and oceans"
+              class="hero-img"
+            />
+            <figcaption>Earth photographed from space</figcaption>
+          </figure>
+        </div>
+      </div>
+    </main>
+
+    <!-- Site footer -->
+    <footer>
+      <div class="container">
+        <p>&copy; 2026 BigPlanetarium. All rights reserved.</p>
+        <!-- Source credit for planet facts -->
+        <p class="footer-source">
+          Planet facts sourced from
+          <a href="https://solarsystem.nasa.gov" target="_blank" rel="noopener"
+            >NASA Solar System Exploration
+          </a>.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
